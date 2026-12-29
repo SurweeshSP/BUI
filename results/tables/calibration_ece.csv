@@ -1,0 +1,7 @@
+model,ece
+B1_markov,0.1053
+B2_markov2_posthoc,0.0681
+A1_behavior_only,0.0755
+A4_bui_net_sum,0.0648
+B4_reranker_v2,0.1948
+B5_ensemble_v2,0.0732

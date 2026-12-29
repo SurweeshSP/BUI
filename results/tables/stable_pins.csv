@@ -1,0 +1,5 @@
+model,policy,hit3,pin_changes_per_ep
+A4_bui_net_sum,raw_top3,0.8878,1.42
+A4_bui_net_sum,stable_pins(margin=0.12),0.8776,0.19
+B5_ensemble_v2,raw_top3,0.9031,1.46
+B5_ensemble_v2,stable_pins(margin=0.12),0.8776,0.19

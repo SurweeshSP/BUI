@@ -1,0 +1,174 @@
+# BUI-Net Mini-Experiment Configuration
+experiment_name: "bui-net-mini"
+seeds: [42, 123, 456]
+
+data:
+  repo_id: "leosltl/Android-in-the-Wild"
+  local_dir: "data/raw/aitw-general-small"
+  processed_dir: "data/processed"
+  allow_patterns:
+    - "general/general-0000*-of-00321"
+    - "general/general-00010-of-00321"
+    - "splits/*.json"
+  max_episodes: null  # set an integer (e.g. 2000) for quick smoke runs; null = all in shards
+  min_episode_steps: 3
+
+tagging:
+  model_name: "all-MiniLM-L6-v2"
+  use_embeddings: true
+  similarity_threshold: 0.28
+  taxonomy:
+    settings:
+      - "settings"
+      - "preferences"
+      - "wifi"
+      - "bluetooth"
+      - "display"
+      - "brightness"
+      - "dark mode"
+      - "sound"
+      - "volume"
+      - "battery"
+      - "privacy"
+      - "security"
+      - "account"
+      - "notifications"
+    search:
+      - "search"
+      - "find"
+      - "query"
+      - "lookup"
+      - "filter"
+      - "explore"
+      - "browse"
+      - "discover"
+    media:
+      - "play"
+      - "pause"
+      - "video"
+      - "audio"
+      - "music"
+      - "song"
+      - "photo"
+      - "camera"
+      - "gallery"
+      - "youtube"
+      - "spotify"
+      - "stream"
+    communication:
+      - "message"
+      - "chat"
+      - "email"
+      - "mail"
+      - "call"
+      - "phone"
+      - "contact"
+      - "send"
+      - "reply"
+      - "sms"
+      - "gmail"
+      - "whatsapp"
+    shopping:
+      - "shop"
+      - "buy"
+      - "cart"
+      - "checkout"
+      - "order"
+      - "price"
+      - "product"
+      - "store"
+      - "amazon"
+      - "deal"
+      - "wishlist"
+    navigation:
+      - "back"
+      - "home"
+      - "menu"
+      - "tab"
+      - "drawer"
+      - "next"
+      - "previous"
+      - "close"
+      - "map"
+      - "directions"
+      - "navigate"
+    system:
+      - "clock"
+      - "alarm"
+      - "timer"
+      - "calendar"
+      - "calculator"
+      - "files"
+      - "storage"
+      - "update"
+      - "install"
+      - "uninstall"
+      - "permission"
+    information:
+      - "weather"
+      - "news"
+      - "article"
+      - "read"
+      - "help"
+      - "about"
+      - "details"
+      - "info"
+      - "status"
+      - "summary"
+    input:
+      - "type"
+      - "edit"
+      - "enter"
+      - "text"
+      - "password"
+      - "username"
+      - "form"
+      - "save"
+      - "submit"
+      - "confirm"
+      - "done"
+
+features:
+  max_seq_len: 20
+  prefix_lengths: [1, 2, 3, 5, 8, 12]
+  train_ratio: 0.70
+  val_ratio: 0.15
+  test_ratio: 0.15
+
+model:
+  embed_dim: 128
+  transformer_layers: 2
+  transformer_heads: 4
+  transformer_dropout: 0.1
+  content_hidden_dim: 64
+  content_latent_dim: 32
+  context_embed_dim: 16
+  context_latent_dim: 32
+  batch_size: 256
+  epochs: 12
+  lr: 0.001
+  weight_decay: 0.0001
+
+segmentation:
+  n_clusters: 5
+  gmm_covariance_type: "diag"
+
+prediction:
+  lgbm_params:
+    n_estimators: 200
+    learning_rate: 0.05
+    num_leaves: 31
+    subsample_for_bin: 50000
+    min_child_samples: 20
+    n_jobs: -1
+    verbose: -1
+
+bandit:
+  alpha: 1.0
+  top_k: 3
+
+results:
+  tables_dir: "results/tables"
+  figures_dir: "results/figures"
+  report_path: "results/report.md"
+  go_nogo_hit3_margin: 0.03

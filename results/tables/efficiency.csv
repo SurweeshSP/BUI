@@ -1,0 +1,16 @@
+mode,seed,n_params,train_time_s,inference_ms_per_sample,best_val_ce
+A1_behavior_only,42,291469,16.59,0.1524,0.8655
+A1_behavior_only,123,291469,5.29,0.1242,0.8749
+A1_behavior_only,456,291469,6.01,0.1445,0.8669
+A2_plus_content,42,304850,8.43,0.1568,0.853
+A2_plus_content,123,304850,5.38,0.137,0.8681
+A2_plus_content,456,304850,6.65,0.192,0.8594
+A3_plus_context,42,299069,4.41,0.1655,0.8613
+A3_plus_context,123,299069,3.84,0.1357,0.8728
+A3_plus_context,456,299069,3.5,0.2895,0.8844
+A4_bui_net_sum,42,312450,3.58,0.1446,0.8604
+A4_bui_net_sum,123,312450,3.51,0.1224,0.8477
+A4_bui_net_sum,456,312450,3.7,0.2402,0.8766
+A5_bui_net_concat,42,320642,3.57,0.1299,0.8548
+A5_bui_net_concat,123,320642,4.37,0.1119,0.8645
+A5_bui_net_concat,456,320642,5.54,0.2116,0.8675

@@ -1,0 +1,13 @@
+bucket,n_samples,model,hit1,hit3
+short (k<=3),78,B1_markov,0.641,0.8974
+short (k<=3),78,B2_markov2_posthoc,0.6538,0.859
+short (k<=3),78,A1_behavior_only,0.7479,0.8504
+short (k<=3),78,A4_bui_net_sum,0.7308,0.8803
+medium (4<=k<=7),81,B1_markov,0.6173,0.9383
+medium (4<=k<=7),81,B2_markov2_posthoc,0.6914,0.8889
+medium (4<=k<=7),81,A1_behavior_only,0.7737,0.8724
+medium (4<=k<=7),81,A4_bui_net_sum,0.7654,0.8848
+long (k>=8),37,B1_markov,0.5676,0.9189
+long (k>=8),37,B2_markov2_posthoc,0.5676,0.9189
+long (k>=8),37,A1_behavior_only,0.6216,0.8829
+long (k>=8),37,A4_bui_net_sum,0.6036,0.9099

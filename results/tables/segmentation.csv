@@ -1,0 +1,3 @@
+algorithm,n_clusters,silhouette,davies_bouldin,goal_purity,majority_goal_baseline,projection_method
+KMeans,5,0.5019,0.99,0.551,0.5,t-SNE
+GMM,5,0.4114,1.4985,0.5663,0.5,t-SNE

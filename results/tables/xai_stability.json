@@ -1,0 +1,26 @@
+{
+  "top5_per_seed": [
+    [
+      "tag_aff_search",
+      "mean_ui_elements_norm",
+      "last_tag_id",
+      "tag_aff_input",
+      "prefix_len"
+    ],
+    [
+      "tag_aff_search",
+      "mean_ui_elements_norm",
+      "last_tag_id",
+      "tag_aff_input",
+      "prefix_len"
+    ],
+    [
+      "tag_aff_search",
+      "mean_ui_elements_norm",
+      "last_tag_id",
+      "tag_aff_input",
+      "prefix_len"
+    ]
+  ],
+  "mean_top5_jaccard_overlap": 1.0
+}

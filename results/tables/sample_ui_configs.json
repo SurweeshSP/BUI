@@ -1,0 +1,62 @@
+[
+  {
+    "episode_id": "1144792202728212675",
+    "segment": "input-focused (C3)",
+    "ui_config": {
+      "density": "compact",
+      "nav_pin": [
+        "input",
+        "search"
+      ],
+      "hidden": [
+        "shopping",
+        "settings"
+      ],
+      "content_emphasis": "input"
+    },
+    "explanation": [
+      "'input' was pinned. The largest push toward it came from tag_aff_other (SHAP +0.500).",
+      "Density set to compact because: prefix screens averaged 8.0 elements with a 100% scroll rate."
+    ]
+  },
+  {
+    "episode_id": "17519862101145264353",
+    "segment": "input-focused (C3)",
+    "ui_config": {
+      "density": "standard",
+      "nav_pin": [
+        "input",
+        "information"
+      ],
+      "hidden": [
+        "shopping",
+        "settings"
+      ],
+      "content_emphasis": "input"
+    },
+    "explanation": [
+      "'input' was pinned. The largest push toward it came from prefix_len (SHAP +0.282).",
+      "Density set to standard because: prefix screens averaged 24.3 elements with a 44% scroll rate."
+    ]
+  },
+  {
+    "episode_id": "9403943403194880621",
+    "segment": "input-focused (C3)",
+    "ui_config": {
+      "density": "compact",
+      "nav_pin": [
+        "input",
+        "search"
+      ],
+      "hidden": [
+        "shopping",
+        "settings"
+      ],
+      "content_emphasis": "input"
+    },
+    "explanation": [
+      "'input' was pinned. The largest push toward it came from tag_aff_input (SHAP +0.636).",
+      "Density set to compact because: prefix screens averaged 31.6 elements with a 0% scroll rate."
+    ]
+  }
+]
